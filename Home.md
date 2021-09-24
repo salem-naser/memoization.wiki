@@ -1,0 +1,1 @@
+#  memoization is caching the results of a function so that the potentially expensive calculations don’t have to be repeated. We’re trading space in memory for speed. Depending on how the memoized function is used, and the characteristics of the function, the result can range from a slight to a dramatic increase in performance
